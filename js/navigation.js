@@ -12,7 +12,9 @@ function showStep(step) {
     ['step1', 'step2', 'step3', 'step4', 'step5'].forEach(hide);
     if (step === 4) {
         show('step4');
-        show('step5');
+        // Hidden for now: Step 5 (Course Load Guidance). Uncomment to bring it back,
+        // along with its heading and message in index.html.
+        // show('step5');
     } else {
         show('step' + step);
     }

@@ -152,19 +152,23 @@ function resultsHtml(assessment) {
             'Check the courses below or speak with your program advisor.</p>';
     }
 
-    if (springSummer.length > MAX_RECOMMENDED_COURSES) {
-        html += '<div class="load-warning">You qualify for ' + springSummer.length + ' Spring/Summer courses, ' +
-            'but they run in a compressed 6-week format. Take no more than ' + MAX_RECOMMENDED_COURSES +
-            ' per term.</div>';
-    }
+    // Hidden for now: the "You qualify for N Spring/Summer courses... take no more than 2" reminder.
+    // Uncomment to bring it back.
+    // if (springSummer.length > MAX_RECOMMENDED_COURSES) {
+    //     html += '<div class="load-warning">You qualify for ' + springSummer.length + ' Spring/Summer courses, ' +
+    //         'but they run in a compressed 6-week format. Take no more than ' + MAX_RECOMMENDED_COURSES +
+    //         ' per term.</div>';
+    // }
 
-    if (otherEligible.length) {
-        html += '<details class="result-more"><summary>Other courses you meet the prerequisites for (' +
-            otherEligible.length + ')</summary>' +
-            '<p class="result-note">These aren\'t on the ' + SPRING_SUMMER.session + ' transition course list, ' +
-            'so they\'re usually taken in Fall or Winter. Check with your department before planning around them.</p>' +
-            resultListHtml(otherEligible) + '</details>';
-    }
+    // Hidden for now: the "Other courses you meet the prerequisites for" section.
+    // Uncomment to bring it back.
+    // if (otherEligible.length) {
+    //     html += '<details class="result-more"><summary>Other courses you meet the prerequisites for (' +
+    //         otherEligible.length + ')</summary>' +
+    //         '<p class="result-note">These aren\'t on the ' + SPRING_SUMMER.session + ' transition course list, ' +
+    //         'so they\'re usually taken in Fall or Winter. Check with your department before planning around them.</p>' +
+    //         resultListHtml(otherEligible) + '</details>';
+    // }
 
     html += '<div class="button-row no-print"><button onclick="window.print()">Print / save as PDF</button></div>';
     return html;
